@@ -16,3 +16,4 @@ __pycache__/
 *.safetensors
 *.onnx
 *.gguf
+.venv-gen/

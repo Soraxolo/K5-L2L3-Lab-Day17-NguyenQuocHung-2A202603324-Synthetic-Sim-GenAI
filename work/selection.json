@@ -1,0 +1,402 @@
+[
+ {
+  "file": "g2_03.png",
+  "group": "g2",
+  "group_desc": "Đêm mưa, người băng qua đường",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, Vietnamese city street at night in the rain, a woman with an umbrella crossing in front of the car, a bus and a car ahead, reflective wet asphalt",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 172977,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g2_04.png",
+  "group": "g2",
+  "group_desc": "Đêm mưa, người băng qua đường",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, Vietnamese city street at night in the rain, a woman with an umbrella crossing in front of the car, a bus and a car ahead, reflective wet asphalt",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 172984,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g2_06.png",
+  "group": "g2",
+  "group_desc": "Đêm mưa, người băng qua đường",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, rainy night in Ho Chi Minh City, a man in a raincoat walking across the road, taillights of a car ahead, blurred rain streaks, dark sky",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 172998,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g3_01.png",
+  "group": "g3",
+  "group_desc": "Ngõ hẹp ban ngày, nhiều người và xe đỗ",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, narrow Vietnamese alley in daytime, parked cars along both sides, several people walking in the alley, laundry and shop signs, bright daylight",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173019,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g3_03.png",
+  "group": "g3",
+  "group_desc": "Ngõ hẹp ban ngày, nhiều người và xe đỗ",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, tight residential alley in Hanoi old quarter, a car parked on the left, people walking towards the camera, low buildings, midday sun",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173033,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g3_04.png",
+  "group": "g3",
+  "group_desc": "Ngõ hẹp ban ngày, nhiều người và xe đỗ",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, tight residential alley in Hanoi old quarter, a car parked on the left, people walking towards the camera, low buildings, midday sun",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173040,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g3_07.png",
+  "group": "g3",
+  "group_desc": "Ngõ hẹp ban ngày, nhiều người và xe đỗ",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, small Vietnamese street between houses, parked cars, a group of people standing and walking, sunny afternoon",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173061,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g3_08.png",
+  "group": "g3",
+  "group_desc": "Ngõ hẹp ban ngày, nhiều người và xe đỗ",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, small Vietnamese street between houses, parked cars, a group of people standing and walking, sunny afternoon",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173068,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g4_01.png",
+  "group": "g4",
+  "group_desc": "Sương mù hoặc ngược sáng",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, Vietnamese road in dense fog, a bus and a car ahead barely visible, a person standing on the roadside, low visibility, grey light",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173075,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g4_03.png",
+  "group": "g4",
+  "group_desc": "Sương mù hoặc ngược sáng",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, foggy morning on a Vietnamese highway, truck and car ahead in the mist, a pedestrian walking on the shoulder, headlights in the fog",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173089,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g5_02.png",
+  "group": "g5",
+  "group_desc": "Giờ tan tầm đông đúc",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, crowded Vietnamese city street at rush hour, buses and cars queued ahead, many pedestrians on the roadside, late afternoon",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173138,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g5_03.png",
+  "group": "g5",
+  "group_desc": "Giờ tan tầm đông đúc",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, traffic jam in Hanoi at rush hour, a city bus on the left, cars stopped ahead, people crossing between vehicles, hazy evening light",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173145,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g5_05.png",
+  "group": "g5",
+  "group_desc": "Giờ tan tầm đông đúc",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, busy street in Ho Chi Minh City during evening rush hour, bus stopped at the kerb, dense car traffic, pedestrians waiting to cross",
+  "negative": "distorted limbs, extra arms, extra legs, deformed face, warped wheels, duplicate objects, melted car body, text, watermark, signature, illustration, cartoon, painting, cctv top view, aerial view, interior of car dashboard",
+  "seed": 173159,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g1_09.png",
+  "group": "g1",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, Vietnamese residential street, a city bus stopped at the kerb on the right, a child in a red t-shirt walking onto the road in front of the bus, a car coming the other way, overcast morning",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174011,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g1_10.png",
+  "group": "g1",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, Vietnamese residential street, a city bus stopped at the kerb on the right, a child in a red t-shirt walking onto the road in front of the bus, a car coming the other way, overcast morning",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174022,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g1_12.png",
+  "group": "g1",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, school bus parked on the right side of a Vietnamese street, a small boy stepping into the lane ahead of the car, houses and shops, daylight",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174044,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g1_13.png",
+  "group": "g1",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, Vietnamese town street, large bus at a bus stop ahead, a child walking across the road in front of the bus, an adult on the pavement, cloudy afternoon",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174055,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g1_15.png",
+  "group": "g1",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, quiet Vietnamese street, bus stopped ahead on the right, two children running across the road, a white car parked on the left, daytime",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174077,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g4_10.png",
+  "group": "g4",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, thick fog on a Vietnamese street, a bus and a car about twenty metres ahead with their lights on, a man in a jacket walking on the roadside, low visibility",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174110,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g4_12.png",
+  "group": "g4",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, foggy morning, a white car directly ahead on the road and a bus behind it, a pedestrian walking along the shoulder, grey misty light",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174132,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g4_16.png",
+  "group": "g4",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, hazy backlit street in Vietnam, bus stopped ahead, silhouette of a pedestrian walking in front of the bus, sun low behind the buildings",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174176,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g5_10.png",
+  "group": "g5",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, bumper to bumper traffic in a Vietnamese city, a city bus directly ahead in the same lane, cars on both sides, pedestrians walking along the kerb, late afternoon",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174198,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g5_12.png",
+  "group": "g5",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, rush hour in Hanoi, a bus stopped at the kerb on the right, cars queued ahead, two pedestrians crossing in front of the car, street level view",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174220,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g2_09.png",
+  "group": "g2",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, rainy night in a Vietnamese city, a pedestrian in a dark coat walking across the road right in front of the car, a bus with lit windows stopped on the right, wet asphalt",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174231,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ },
+ {
+  "file": "g2_12.png",
+  "group": "g2",
+  "group_desc": "",
+  "prompt": "photo taken from a car dashcam, forward facing view of the road, eye level, 35mm lens, night rain, a woman crossing a Vietnamese street, a white car stopped ahead, street lamp reflections on the wet road",
+  "negative": "aerial view, drone view, top down, long exposure, light trails, empty road, distorted limbs, extra arms, deformed face, warped wheels, duplicate objects, text, watermark, illustration, cartoon, split image, collage, border",
+  "seed": 174264,
+  "steps": 32,
+  "guidance_scale": 7.5,
+  "size": [
+   640,
+   384
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+ }
+]
